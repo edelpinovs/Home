@@ -16,14 +16,19 @@ Sitio estático bilingüe (inglés / español) con perfil, proyectos, experienci
 
 Abre `index.html` en el navegador. Para forzar un idioma: `index.html?lang=es` o `?lang=en`.
 
-## Publicar en GitHub Pages (gratis)
+## Publicar
 
-1. En GitHub crea un repositorio **público** llamado exactamente `edelpinovs.github.io`, sin README.
-2. Sube estos archivos a la rama `main` (o pide que se prepare el PR).
-3. En el repo: **Settings → Pages → Source: Deploy from a branch → main / (root)**.
-4. En uno o dos minutos queda en `https://edelpinovs.github.io`.
+Este repo (`edelpinovs/Home`) es privado. Dos caminos gratis:
 
-Alternativa: importar el repo en Vercel como sitio estático (sin framework).
+**Vercel (funciona con el repo privado)**
+1. En vercel.com: **Add New → Project → Import** `edelpinovs/Home`.
+2. Framework Preset: **Other**. Sin comando de build. Output: la raíz.
+3. **Deploy**. Queda en una dirección `*.vercel.app` (se puede cambiar el nombre del proyecto o poner un dominio propio).
+
+**GitHub Pages (requiere repo público en el plan gratis)**
+1. **Settings → General → Change visibility → Public**.
+2. **Settings → Pages → Source: Deploy from a branch → main / (root)**.
+3. Queda en `https://edelpinovs.github.io/Home/`. Para tenerla en `https://edelpinovs.github.io`, el repo debe llamarse `edelpinovs.github.io`.
 
 ## Pendientes antes de publicar
 
